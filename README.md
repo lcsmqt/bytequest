@@ -84,3 +84,15 @@ Roadmap: 14+ mundos adicionais (strings, coleções, funções, OOP, async…).
 ## Licença
 
 MIT — ver [LICENSE](LICENSE)
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+- `2026-11-28` — fix: script de atualização do README e branches do workflow
+- `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
+- `2026-09-19` — feat: publish BYTEQUEST v0.1.0 with 5 playable worlds
+- `2026-09-17` — feat: playable vertical slice — World 0 (O Primeiro Shell)
+- `2026-09-17` — chore: add project master prompt (Core.txt)
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._

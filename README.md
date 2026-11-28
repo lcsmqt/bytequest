@@ -84,3 +84,10 @@ Roadmap: 14+ mundos adicionais (strings, coleções, funções, OOP, async…).
 ## Licença
 
 MIT — ver [LICENSE](LICENSE)
+
+## Últimas atualizações
+
+<!-- UPDATES:START -->
+<!-- UPDATES:END -->
+
+_Esta lista é atualizada automaticamente a cada push na branch principal._
